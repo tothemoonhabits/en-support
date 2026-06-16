@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  ════════════════════════════════════════════════════════════════════════
+  TO THE MOON — SUPPORT PAGE
+  ════════════════════════════════════════════════════════════════════════
+  Use this page's public URL as the "Support URL" in App Store Connect.
+  Fonts: same 5 self-hosted files as the privacy policy — place this file
+  next to privacy-policy.html so they share the /fonts folder.
+  Update the privacy policy link below if your hosted filename differs.
+  ════════════════════════════════════════════════════════════════════════
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — To The Moon</title>
+<meta name="description" content="Get help with To The Moon: subscriptions, account, photos, notifications, and how to contact us.">
+<style>
+  @font-face {
+    font-family: "Audiowide";
+    src: url("fonts/Audiowide-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Poppins";
+    src: url("fonts/Poppins-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Poppins";
+    src: url("fonts/Poppins-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Poppins";
+    src: url("fonts/Poppins-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Poppins";
+    src: url("fonts/Poppins-SemiBold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --void: #050510;
+    --void-2: #0a0a1c;
+    --cyan: #21FEF0;
+    --magenta: #CF70EA;
+    --ink: #E9EBF4;
+    --dim: #9BA1B8;
+    --faint: #6A7088;
+    --hairline: rgba(233, 235, 244, 0.10);
+    --card: rgba(255, 255, 255, 0.025);
+    --max: 720px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--void);
+    color: var(--ink);
+    font-family: "Poppins", system-ui, sans-serif;
+    font-weight: 300;
+    font-size: 16.5px;
+    line-height: 1.75;
+    overflow-x: hidden;
+  }
+
+  .sky {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(33, 254, 240, 0.06), transparent 60%),
+      radial-gradient(ellipse 60% 40% at 85% 110%, rgba(207, 112, 234, 0.05), transparent 60%),
+      linear-gradient(180deg, var(--void-2) 0%, var(--void) 35%);
+  }
+  .stars, .stars-2 {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-repeat: repeat;
+  }
+  .stars {
+    background-image:
+      radial-gradient(1.4px 1.4px at 25px 35px, rgba(255,255,255,0.9), transparent),
+      radial-gradient(1px 1px at 110px 90px, rgba(33,254,240,0.8), transparent),
+      radial-gradient(1.2px 1.2px at 200px 160px, rgba(255,255,255,0.7), transparent),
+      radial-gradient(1px 1px at 320px 60px, rgba(255,255,255,0.55), transparent),
+      radial-gradient(1.3px 1.3px at 410px 220px, rgba(207,112,234,0.75), transparent),
+      radial-gradient(1px 1px at 60px 250px, rgba(255,255,255,0.6), transparent);
+    background-size: 480px 300px;
+    animation: twinkle 6s ease-in-out infinite alternate;
+  }
+  .stars-2 {
+    background-image:
+      radial-gradient(0.8px 0.8px at 80px 120px, rgba(255,255,255,0.5), transparent),
+      radial-gradient(0.7px 0.7px at 240px 40px, rgba(255,255,255,0.4), transparent),
+      radial-gradient(0.9px 0.9px at 360px 180px, rgba(33,254,240,0.45), transparent),
+      radial-gradient(0.7px 0.7px at 150px 260px, rgba(255,255,255,0.35), transparent),
+      radial-gradient(0.8px 0.8px at 430px 100px, rgba(207,112,234,0.4), transparent);
+    background-size: 520px 320px;
+    animation: twinkle 9s ease-in-out infinite alternate-reverse;
+  }
+  @keyframes twinkle {
+    from { opacity: 0.55; }
+    to   { opacity: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .stars, .stars-2 { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 28px 100px;
+  }
+
+  header {
+    padding: 100px 0 56px;
+    text-align: center;
+  }
+  .brand {
+    font-family: "Audiowide", sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    text-shadow: 0 0 18px rgba(33, 254, 240, 0.45);
+  }
+  h1 {
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-size: clamp(32px, 6vw, 48px);
+    margin: 22px 0 16px;
+    letter-spacing: 0.02em;
+    background: linear-gradient(92deg, var(--cyan) 10%, #d9faff 50%, var(--magenta) 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero-sub {
+    color: var(--dim);
+    max-width: 520px;
+    margin: 0 auto;
+    font-size: 16px;
+  }
+
+  .contact-card {
+    border: 1px solid rgba(33, 254, 240, 0.35);
+    border-radius: 18px;
+    background: rgba(33, 254, 240, 0.05);
+    padding: 30px 32px;
+    text-align: center;
+    margin-bottom: 70px;
+    box-shadow: 0 0 30px rgba(33, 254, 240, 0.07);
+  }
+  .contact-card .label {
+    font-family: "Audiowide", sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 12px;
+  }
+  .contact-card a.mail {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: clamp(17px, 4vw, 22px);
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(33,254,240,0.45);
+    transition: border-color 0.2s;
+    word-break: break-all;
+  }
+  .contact-card a.mail:hover { border-bottom-color: var(--cyan); }
+  .contact-card p {
+    color: var(--dim);
+    font-size: 14.5px;
+    margin-top: 14px;
+  }
+
+  h2.faq-title {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+  .faq-sub { color: var(--faint); font-size: 14.5px; margin-bottom: 28px; }
+
+  details {
+    border: 1px solid var(--hairline);
+    border-radius: 14px;
+    background: var(--card);
+    margin-bottom: 14px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+  details[open] { border-color: rgba(33, 254, 240, 0.35); }
+  summary {
+    cursor: pointer;
+    padding: 18px 22px;
+    font-weight: 500;
+    color: #fff;
+    list-style: none;
+    position: relative;
+    padding-right: 48px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    position: absolute;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--cyan);
+    font-weight: 400;
+    font-size: 20px;
+  }
+  details[open] summary::after { content: "−"; }
+  details .a {
+    padding: 0 22px 20px;
+    color: var(--dim);
+    font-size: 15.5px;
+  }
+  details .a strong { color: var(--ink); font-weight: 500; }
+  details .a a { color: var(--cyan); text-decoration: none; border-bottom: 1px solid rgba(33,254,240,0.3); }
+
+  /* ── FAQ section picker ─────────────────────────────────────── */
+  .picker {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 26px;
+    flex-wrap: wrap;
+  }
+  .picker button {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 14.5px;
+    letter-spacing: 0.03em;
+    padding: 11px 22px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    color: var(--dim);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .picker button:hover { color: var(--ink); }
+  .picker button.active-cyan {
+    color: var(--void);
+    background: var(--cyan);
+    border-color: var(--cyan);
+    box-shadow: 0 0 22px rgba(33, 254, 240, 0.35);
+  }
+  .picker button.active-mag {
+    color: var(--void);
+    background: var(--magenta);
+    border-color: var(--magenta);
+    box-shadow: 0 0 22px rgba(207, 112, 234, 0.4);
+  }
+  [hidden] { display: none !important; }
+
+  /* Magenta variant for Habit Tracking answers */
+  details.mag[open] { border-color: rgba(207, 112, 234, 0.45); }
+  details.mag summary::after { color: var(--magenta); }
+  details.mag .a strong { color: var(--ink); }
+  details.mag .a b { color: var(--magenta); font-weight: 500; }
+
+  footer {
+    border-top: 1px solid var(--hairline);
+    margin-top: 70px;
+    padding-top: 36px;
+    text-align: center;
+    color: var(--faint);
+    font-size: 13.5px;
+  }
+  footer .brand { font-size: 12px; display: block; margin-bottom: 12px; }
+  footer a { color: var(--dim); text-decoration: none; border-bottom: 1px solid var(--hairline); }
+  footer a:hover { color: var(--cyan); }
+
+  ::selection { background: rgba(33, 254, 240, 0.25); }
+  :focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<div class="sky" aria-hidden="true"></div>
+<div class="stars" aria-hidden="true"></div>
+<div class="stars-2" aria-hidden="true"></div>
+
+<div class="wrap">
+
+  <header>
+    <div class="brand">To The Moon</div>
+    <h1>Support</h1>
+    <p class="hero-sub">Questions, problems, feedback. We read everything.</p>
+  </header>
+
+  <div class="contact-card">
+    <div class="label">Contact us</div>
+    <a class="mail" href="mailto:tothemoonhabits@gmail.com">tothemoonhabits@gmail.com</a>
+    <p>Include your username and, if it helps, a screenshot of what you're seeing.</p>
+  </div>
+
+  <h2 class="faq-title">Frequent questions</h2>
+  <p class="faq-sub">Pick a topic.</p>
+
+  <div class="picker" role="tablist" aria-label="FAQ topics">
+    <button id="btn-common" class="active-cyan" role="tab" aria-selected="true" aria-controls="tab-common" onclick="showTab('common')">Common Concerns</button>
+    <button id="btn-tracking" role="tab" aria-selected="false" aria-controls="tab-tracking" onclick="showTab('tracking')">Habit Tracking</button>
+  </div>
+
+  <div id="tab-common" role="tabpanel">
+  <details>
+    <summary>How do I manage or cancel my subscription?</summary>
+    <div class="a">All subscriptions and free trials are handled directly by Apple. To manage or cancel: open <strong>Settings</strong> on your iPhone → tap your name → <strong>Subscriptions</strong> → select To The Moon. Cancelling stops future billing; your plan stays active until the end of the period you already paid for. We never see or store your payment details.</div>
+  </details>
+
+  <details>
+    <summary>I paid but my subscription isn't showing. What do I do?</summary>
+    <div class="a">First, make sure you're signed in to the same account you purchased with, then reopen the app — your plan is verified automatically when the app launches. If it still doesn't appear, contact us at <a href="mailto:tothemoonhabits@gmail.com"><strong>tothemoonhabits@gmail.com</strong></a> with your username and we'll sort it out.</div>
+  </details>
+
+  <details>
+    <summary>What's the difference between the plans?</summary>
+    <div class="a"><strong>Free</strong> includes the complete habit tracking system with up to 3 album photos. <strong>Comfort</strong> raises the album cap to 365 photos and unlocks vision board and milestone photos. <strong>Pro</strong> removes photo limits entirely. Current prices, trials, and billing periods are always shown in the app's subscription screen.</div>
+  </details>
+
+  <details>
+    <summary>How do I delete my account?</summary>
+    <div class="a">From the <strong>Profile</strong> screen inside the app. Deletion is permanent and runs automatically: your habits, records, notes, photos, Journey, and settings are removed from our servers, and the account cannot be recovered — by you or by us. You can also request deletion by email from the address linked to your account.</div>
+  </details>
+
+  <details>
+    <summary>My reminders aren't arriving.</summary>
+    <div class="a">Check two places: inside the app, make sure notifications are enabled in your settings; then in iOS <strong>Settings → Notifications → To The Moon</strong>, confirm notifications are allowed. If you use Focus modes or scheduled summaries, they can delay or silence reminders too.</div>
+  </details>
+
+  <details>
+    <summary>How is my data handled?</summary>
+    <div class="a">Your habits, records, notes, photos, and Journey are private to your account — no other user is shown them anywhere in the app. The full details of what we collect and why are in our <a href="https://tothemoonhabits.github.io/en-privacy-policy/">Privacy Policy</a>.</div>
+  </details>
+
+  <details>
+    <summary>I found a bug or have a feature idea.</summary>
+    <div class="a">We want it. Email <a href="mailto:tothemoonhabits@gmail.com"><strong>tothemoonhabits@gmail.com</strong></a> — for bugs, tell us your device model, iOS version, and what you were doing when it happened. Every report gets read.</div>
+  </details>
+  </div>
+
+  <div id="tab-tracking" role="tabpanel" hidden>
+
+  <details class="mag">
+    <summary>How do points work?</summary>
+    <div class="a">Every week you have <b>100 points</b> in play: your <strong>Build</strong> list distributes 50 points across its habits, and your <strong>Break</strong> list distributes the other 50. Points are split by <strong>priority</strong> — higher-priority habits are worth more — and marking a habit <strong>done</strong> earns its points while <strong>missed</strong> loses them. A perfect week scores 100.</div>
+  </details>
+
+  <details class="mag">
+    <summary>Why did the point values for my habits change?</summary>
+    <div class="a">Because the weekly budget is fixed. Each list always distributes exactly 50 points, so when you <strong>add, remove, or re-prioritize</strong> a habit, the budget redistributes and every habit's value adjusts. Two habits with the same priority are always worth the same per mark, no matter how many days each is scheduled.</div>
+  </details>
+
+  <details class="mag">
+    <summary>What is the Goal of the Week?</summary>
+    <div class="a">One special habit you crown each week. It's worth <b>3× your most valuable regular habit</b>, making it the single biggest swing in your week — completing it is a statement, missing it stings. Choose it deliberately.</div>
+  </details>
+
+  <details class="mag">
+    <summary>What is rocket fuel?</summary>
+    <div class="a">Your momentum meter, from <b>0 to 3</b>. Completing a habit adds fuel (up to 3), missing one drains it (down to 0). Your fuel level is reflected across the app — including your widgets and app icon — so one glance at your home screen tells you how the mission is going.</div>
+  </details>
+
+  <details class="mag">
+    <summary>What happens when the week resets?</summary>
+    <div class="a">At the end of the week, your finished week is <strong>archived into your Record</strong> — totals, done and missed counts, and your fuel level are preserved as history. Then a fresh week begins with all your habits back to pending. Your Record is permanent; your week is a clean slate.</div>
+  </details>
+
+  <details class="mag">
+    <summary>What happens to habits I never mark?</summary>
+    <div class="a">Don't leave days unresolved. The app reminds you when previous days still have unchecked habits, and warns you near the end of the week — unresolved scheduled habits can cost you their points when the week closes. Marking honestly, even marking <strong>missed</strong>, keeps your Record true.</div>
+  </details>
+
+  <details class="mag">
+    <summary>Can I customize a habit after creating it?</summary>
+    <div class="a">Yes — tap a habit card to expand it. From there you can change its <strong>color</strong>, adjust its <strong>time and scheduled days</strong>, and write <strong>notes</strong> that stay attached to it. Your points history for the week stays intact while you customize.</div>
+  </details>
+
+  </div>
+
+  <footer>
+    <span class="brand">To The Moon</span>
+    Build what raises you. Break what drains you.<br>
+    <a href="https://tothemoonhabits.github.io/en-privacy-policy/">Privacy Policy</a> · © Jesus Legardi. All rights reserved.
+  </footer>
+
+</div>
+
+<script>
+  function showTab(which) {
+    var common = which === 'common';
+    document.getElementById('tab-common').hidden = !common;
+    document.getElementById('tab-tracking').hidden = common;
+    var bc = document.getElementById('btn-common');
+    var bt = document.getElementById('btn-tracking');
+    bc.classList.toggle('active-cyan', common);
+    bc.setAttribute('aria-selected', common);
+    bt.classList.toggle('active-mag', !common);
+    bt.setAttribute('aria-selected', !common);
+  }
+</script>
+
+</body>
+</html>
